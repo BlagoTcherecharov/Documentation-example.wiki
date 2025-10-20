@@ -4,6 +4,7 @@
 1.1 [Create a table](##Create-a-table) \
 1.2 [Create link and email link](#Create-link-and-email-link)
 2. [Text and image](#Text-and-image)
+3. [Video](#Video)
 
 # Tasks
 ## Create a table
@@ -30,6 +31,6 @@ To complete this task, follow the steps:
 
 # Video
 <div>
-<a href= "https://www.youtube.com/watch?v=hzt_O4BH3GA">Yt link</a>
+<a href= "https://www.youtube.com/watch?v=hzt_O4BH3GA">Yt link</a> \
 <img src="https://i.ytimg.com/vi_webp/hzt_O4BH3GA/mqdefault.webp"/></a>
 </div>
