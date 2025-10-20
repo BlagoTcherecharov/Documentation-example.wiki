@@ -31,6 +31,6 @@ To complete this task, follow the steps:
 
 # Video
 <div>
-<a href= "https://www.youtube.com/watch?v=hzt_O4BH3GA">Yt link</a> </br>
+<a href= "https://www.youtube.com/watch?v=hzt_O4BH3GA"></a>
 <img src="https://i.ytimg.com/vi_webp/hzt_O4BH3GA/mqdefault.webp"/></a>
 </div>
