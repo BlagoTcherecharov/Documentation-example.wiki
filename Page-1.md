@@ -22,3 +22,6 @@ To complete this task, follow the steps:
 
 [Musala](https://en.wikipedia.org/wiki/Musala) \
 [Email test](mailto:test@test.com)
+
+# Image
+![image](https://github.com/BlagoTcherecharov/Documentation-example/blob/main/Musala.jpg)
