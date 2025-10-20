@@ -3,6 +3,7 @@
 1. [Tasks](#Tasks) \
 1.1 [Create a table](##Create-a-table) \
 1.2 [Create link and email link](#Create-link-and-email-link)
+2. [Text and image](#Text-and-image)
 
 # Tasks
 ## Create a table
@@ -23,5 +24,6 @@ To complete this task, follow the steps:
 [Musala](https://en.wikipedia.org/wiki/Musala) \
 [Email test](mailto:test@test.com)
 
-# Image
+# Text and image
+[Musala text](https://github.com/BlagoTcherecharov/Documentation-example/blob/main/Musala.txt) \
 ![image](https://github.com/BlagoTcherecharov/Documentation-example/blob/main/Musala.jpg)
