@@ -1,6 +1,8 @@
 # Header 1
 ## Table of contents
-
+1. [Tasks](#Tasks) \
+1.1 [Create a table](##Create-a-table) \
+1.2 [Create link and email link](#Create-link-and-email-link)
 
 # Tasks
 ## Create a table
@@ -18,5 +20,5 @@ To complete this task, follow the steps:
 
 ## Create link and email link
 
-[Musala](https://en.wikipedia.org/wiki/Musala)
+[Musala](https://en.wikipedia.org/wiki/Musala) \
 [Email test](mailto:test@test.com)
