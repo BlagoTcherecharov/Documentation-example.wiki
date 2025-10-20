@@ -27,3 +27,9 @@ To complete this task, follow the steps:
 # Text and image
 [Musala text](https://github.com/BlagoTcherecharov/Documentation-example/blob/main/Musala.txt) \
 ![image](https://github.com/BlagoTcherecharov/Documentation-example/blob/main/Musala.jpg)
+
+# Video
+<div>
+<a href= "https://www.youtube.com/watch?v=hzt_O4BH3GA"></a>
+<img href="https://i.ytimg.com/vi_webp/hzt_O4BH3GA/mqdefault.webp"/></a>
+</div>
