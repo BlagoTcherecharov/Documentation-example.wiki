@@ -5,6 +5,7 @@
 1.2 [Create link and email link](#Create-link-and-email-link)
 2. [Text and image](#Text-and-image)
 3. [Video](#Video)
+4. [Bold, italic and underline](#Bold-italic-and-underline)
 
 # Tasks
 ## Create a table
@@ -33,3 +34,10 @@ To complete this task, follow the steps:
 <div>
 <a href= "https://www.youtube.com/watch?v=hzt_O4BH3GA"><img src="https://i.ytimg.com/vi_webp/hzt_O4BH3GA/mqdefault.webp"/></a></a>
 </div>
+
+# Bold, italic and underline
+**This text is bold.** \
+*This text is italic.* \
+<ins>This text is underlined.</ins> \
+<ins>***This text is all three.***</ins> \
+This text consist of **bold**, *italic* and <ins>underline</ins>.
